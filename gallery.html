@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Together — Каталог принтів</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+font-family: 'Segoe UI', sans-serif;
+background-color: #ffffff;
+color: #005088;
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
+
+header {
+background-color: #ffffff;
+border-bottom: 2px solid #f0f0f0;
+padding: 20px 40px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+.logo { font-size: 24px; font-weight: bold; text-transform: uppercase; color: #005088; }
+.logo span { color: #FFD700; }
+
+nav ul { display: flex; list-style: none; gap: 30px; }
+nav ul li a { text-decoration: none; color: #005088; font-weight: 500; font-size: 16px; }
+nav ul li a:hover { color: #FFD700; }
+nav ul li a.active { color: #FFD700; border-bottom: 2px solid #FFD700; }
+
+main { flex: 1; padding: 40px; max-width: 1200px; margin: 0 auto; width: 100%; }
+
+h2 { text-align: center; margin-bottom: 40px; font-size: 32px; }
+
+.grid-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 30px;
+}
+
+.product-card {
+background: #ffffff;
+border: 1px solid #e2e8f0;
+border-radius: 15px;
+padding: 20px;
+text-align: center;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 20px rgba(0, 80, 136, 0.1);
+}
+
+.image-box {
+width: 100%;
+aspect-ratio: 1 / 1;
+background-color: #f8fafc;
+border-radius: 10px;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-bottom: 15px;
+border: 1px dashed #005088;
+color: #94a3b8;
+font-size: 14px;
+}
+
+.product-card h3 { font-size: 20px; margin-bottom: 10px; color: #005088; }
+.product-card p { font-size: 14px; color: #64748b; margin-bottom: 15px; }
+
+.btn-view {
+display: inline-block;
+padding: 10px 20px;
+background: #005088;
+color: white;
+text-decoration: none;
+border-radius: 20px;
+font-size: 14px;
+transition: background 0.3s;
+}
+
+.btn-view:hover { background: #FFD700; color: #005088; }
+
+footer { border-top: 2px solid #f0f0f0; padding: 25px; text-align: center; color: #94a3b8; font-size: 14px; margin-top: auto; }
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Toge<span>ther</span></div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="gallery.html" class="active">Gallery</a></li>
+<li><a href="#">About Us</a></li>
+<li><a href="#">Contact Us</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<h2>Каталог патріотичних принтів</h2>
+
+<div class="grid-container">
+<div class="product-card">
+<div class="image-box">[Макет: Карта України]</div>
+<h3>Принт "Карта Сили"</h3>
+<p>Розмір: 25х25 см. Товщина ліній >3мм. Ідеально для синього вінілу.</p>
+<a href="#" class="btn-view">Детальніше</a>
+</div>
+
+<div class="product-card">
+<div class="image-box">[Макет: Руки Together]</div>
+<h3>Принт "Єдність"</h3>
+<p>Двоколірний дизайн (синій/жовтий). Порізка "стик у стик".</p>
+<a href="#" class="btn-view">Детальніше</a>
+</div>
+
+<div class="product-card">
+<div class="image-box">[Макет: Серце Києва]</div>
+<h3>Принт "Серце"</h3>
+<p>Стилізований арт для термопереносу. Витримує багато прань.</p>
+<a href="#" class="btn-view">Детальніше</a>
+</div>
+</div>
+</main>
+
+<footer>
+<p>&copy; 2026 Патріотичний бренд "Together". Сторінка Каталогу.</p>
+</footer>
+
+</body>
+</html>

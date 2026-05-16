@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Together — Контакти</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+font-family: 'Segoe UI', sans-serif;
+background-color: #ffffff;
+color: #005088;
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
+header {
+background-color: #ffffff;
+border-bottom: 2px solid #f0f0f0;
+padding: 20px 40px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top: 0; z-index: 100;
+}
+.logo { font-size: 24px; font-weight: bold; text-transform: uppercase; color: #005088; }
+.logo span { color: #FFD700; }
+nav ul { display: flex; list-style: none; gap: 30px; }
+nav ul li a { text-decoration: none; color: #005088; font-weight: 500; font-size: 16px; }
+nav ul li a:hover { color: #FFD700; }
+nav ul li a.active { color: #FFD700; border-bottom: 2px solid #FFD700; }
+
+main { flex: 1; padding: 60px 40px; max-width: 600px; margin: 0 auto; width: 100%; }
+h2 { text-align: center; margin-bottom: 30px; font-size: 32px; }
+
+/* СТИЛІ ФОРМИ З ПІДРУЧНИКА */
+form {
+background: #fafafa;
+border: 1px solid #e2e8f0;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+.form-group {
+margin-bottom: 20px;
+}
+.form-group label {
+display: block;
+margin-bottom: 8px;
+font-weight: 600;
+font-size: 14px;
+}
+.form-group input, .form-group textarea {
+width: 100%;
+padding: 12px;
+border: 1px solid #cbd5e1;
+border-radius: 8px;
+font-family: inherit;
+font-size: 15px;
+color: #334155;
+outline: none;
+transition: border-color 0.3s;
+}
+.form-group input:focus, .form-group textarea:focus {
+border-color: #005088;
+}
+button {
+width: 100%;
+padding: 14px;
+background-color: #005088;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+button:hover {
+background-color: #FFD700;
+color: #005088;
+}
+footer { border-top: 2px solid #f0f0f0; padding: 25px; text-align: center; color: #94a3b8; font-size: 14px; margin-top: auto; }
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Toge<span>ther</span></div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html" class="active">Contact Us</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<h2>Зворотній зв'язок</h2>
+
+<form onsubmit="alert('Дякуємо! Ваше повідомлення успішно надіслано офіційному бренду Together.'); return false;">
+<div class="form-group">
+<label for="name">Ваше ім'я:</label>
+<input type="text" id="name" placeholder="Введіть ім'я" required>
+</div>
+<div class="form-group">
+<label for="email">Ваш Email:</label>
+<input type="email" id="email" placeholder="example@mail.com" required>
+</div>
+<div class="form-group">
+<label for="message">Повідомлення або замовлення принта:</label>
+<textarea id="message" rows="5" placeholder="Опишіть вашу ідею або задайте питання щодо вінілових макетів..." required></textarea>
+</div>
+<button type="submit">Надіслати запит</button>
+</form>
+</main>
+
+<main style="flex: none; padding-top: 0; text-align: center; margin-top: -30px;">
+<p style="font-size: 14px; color: #64748b;">Або пишіть нам на: <strong>info@together-brand.ua</strong></p>
+</main>
+
+<footer>
+<p>&copy; 2026 Патріотичний бренд "Together". Сторінка Контактів.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Together — Про нас</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+font-family: 'Segoe UI', sans-serif;
+background-color: #ffffff;
+color: #005088;
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
+header {
+background-color: #ffffff;
+border-bottom: 2px solid #f0f0f0;
+padding: 20px 40px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top: 0; z-index: 100;
+}
+.logo { font-size: 24px; font-weight: bold; text-transform: uppercase; color: #005088; }
+.logo span { color: #FFD700; }
+nav ul { display: flex; list-style: none; gap: 30px; }
+nav ul li a { text-decoration: none; color: #005088; font-weight: 500; font-size: 16px; }
+nav ul li a:hover { color: #FFD700; }
+nav ul li a.active { color: #FFD700; border-bottom: 2px solid #FFD700; }
+
+main { flex: 1; padding: 60px 40px; max-width: 900px; margin: 0 auto; width: 100%; text-align: center; }
+h2 { font-size: 36px; margin-bottom: 30px; }
+
+.story-container {
+background-color: #fafafa;
+border-left: 5px solid #FFD700;
+padding: 40px;
+border-radius: 0 20px 20px 0;
+text-align: left;
+box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+.story-container p {
+font-size: 18px;
+line-height: 1.8;
+color: #334155;
+margin-bottom: 20px;
+}
+.highlight {
+font-weight: bold;
+color: #005088;
+}
+footer { border-top: 2px solid #f0f0f0; padding: 25px; text-align: center; color: #94a3b8; font-size: 14px; margin-top: auto; }
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Toge<span>ther</span></div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="about.html" class="active">About Us</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<h2>Наша історія</h2>
+<div class="story-container">
+<p>Бренд <span class="highlight">Together</span> народився в Києві — місті, яке щодня демонструє всьому світу приклади неймовірної стійкості та незламності. Наше життя тут сьогодні — це щоденний акт хоробрості під постійними обстрілами та звуками повітряних тривог.</p>
+<p>Саме тому ми вирішили створювати одяг, який несе глибокий патріотичний сенс. Наші принти — це не просто малюнки. Переплетені руки, символічні карти та серця відображають єдність українців та нашу безумовну підтримку один одного у найнайважчі часи.</p>
+<p>Всі макети ми розробляємо з особливою технічною точністю: товсті, впевнені лінії ідеально підходять для якісної порізки вінілу на плоттері, створюючи довговічні та міцні речі. Одягаючи "Together", ви заявляєте світові: <span class="highlight">ми стоїмо разом, попри все.</span></p>
+</div>
+</main>
+
+<footer>
+<p>&copy; 2026 Патріотичний бренд "Together". Сторінка Про нас.</p>
+</footer>
+
+</body>
+</html>
